@@ -12,7 +12,7 @@ I ❤️ Engineering. It's the most effective way to solve problems.\
 ---
 
 I run [Pensieve Labs](https://pensievelabs.org), and a few other things.
-(A lot coming soon).
+I am a 2nd time founder. First thing I built was an education app for MBBS students for NEETPG prep, that failed. I also built a social media app for doctors that I scaled to 10k users. That was shutdown too.
 
 ## What I'm working on mostly
 
