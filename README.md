@@ -78,7 +78,6 @@ I support open-source. More things on the way.
 ![React](https://img.shields.io/badge/-React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 ![Vite](https://img.shields.io/badge/-Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
 ![Blueprint](https://img.shields.io/badge/-Blueprint%20(Palantir)-137CBD?style=flat-square&logo=palantir&logoColor=white)
-![Zustand](https://img.shields.io/badge/-Zustand-433E38?style=flat-square)
 
 
 **Healthcare specific**
