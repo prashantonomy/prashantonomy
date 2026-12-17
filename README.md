@@ -70,7 +70,6 @@ I support open-source. More things on the way.
 ![Lambda](https://img.shields.io/badge/-Lambda-FF9900?style=flat-square&logo=awslambda&logoColor=white)
 ![TLA+](https://img.shields.io/badge/-TLA%2B-3F51B5?style=flat-square)
 ![Alloy](https://img.shields.io/badge/-Alloy-37474F?style=flat-square)
-![dependency-cruiser](https://img.shields.io/badge/-dependency--cruiser-5D5DFF?style=flat-square)
 
 
 **Front**
