@@ -100,6 +100,6 @@ I support open-source. More things on the way.
 
 - I firmly believe AI is only good at engineering as much as the engineer using it. Vibe coders turned founders who haven't written code for at least a couple of years before using AI aren't going to make it. At least not for the next few years. Rest is taste.
 ---
-- Company: [pensievelabs.org](https://www.pensievelabs.org)
-- Personal: [prashant.pensievelabs.org](https://prashant.pensievelabs.org)
+- Company: [Pensieve Labs](https://pensievelabs.org)
+- Personal: [Prashantonomy](https://www.prashantonomy.com)
 - Email: [prashant@pensievelabs.org](mailto:prashant@pensievelabs.org)
